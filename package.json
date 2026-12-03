@@ -45,8 +45,8 @@
     "@typescript-eslint/eslint-plugin": "^7.1.0",
     "@typescript-eslint/parser": "^7.1.0",
     "@zowe/cli": "^8.42.0",
-    "@zowe/cli-test-utils": "^8.41.1",
-    "@zowe/imperative": "^8.41.1",
+    "@zowe/cli-test-utils": "^8.44.0",
+    "@zowe/imperative": "^8.44.0",
     "chalk": "^4.1.2",
     "env-cmd": "^10.1.0",
     "eslint": "^8.57.0",
@@ -144,6 +144,5 @@
   "license": "EPL-2.0",
   "engines": {
     "node": ">=20.9.0"
-  },
-  "packageManager": "npm@10.9.8"
+  }
 }

@@ -2,6 +2,10 @@
 
 All notable changes to the IBM® MQ Plug-in for Zowe CLI will be documented in this file.
 
+## Recent Changes
+
+- BugFix: Updated dependencies for technical currency. [#161](https://github.com/zowe/zowe-cli-mq-plugin/pull/161)
+
 ## `4.0.1`
 
 - Breaking: Changed the default value of the `reject-unauthorized` option to `true` so that TLS certificates presented by the IBM MQ REST API are validated by default, preventing credentials from being sent over an unverified connection. Profiles or commands relying on the previous insecure default must now explicitly pass `--reject-unauthorized false`. [#127](https://github.com/zowe/zowe-cli-mq-plugin/pull/127)

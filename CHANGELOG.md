@@ -4,7 +4,7 @@ All notable changes to the IBM® MQ Plug-in for Zowe CLI will be documented in t
 
 ## Recent Changes
 
-- Update: Updated development dependencies.
+- BugFix: Updated the minimum supported Node.js version to 22.11.0. [#162](https://github.com/zowe/zowe-cli-mq-plugin/pull/162)
 
 ## `4.0.2`
 

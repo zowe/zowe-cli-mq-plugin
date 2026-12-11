@@ -13,7 +13,9 @@ const fs = require("fs");
 const { globSync } = require("tinyglobby");
 
 // process all JavaScript and TypeScript files
-const filePaths = globSync("{__mocks__,src,gulp,__tests__,jenkins,scripts}{/**/*.js,/**/*.ts}");
+const filePaths = globSync("{__mocks__,src,gulp,__tests__,jenkins,scripts}{/**/*.js,/**/*.ts}", {
+    ignore: ["__tests__/__results__/**"]
+});
 
 // turn the license file into a multi line comment
 const desiredLineLength = 80;
